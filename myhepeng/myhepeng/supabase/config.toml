@@ -1,0 +1,18 @@
+# MyHepeng — konfigurasi Supabase CLI (minimal). Jalankan `supabase init` bila perlu file lengkap,
+# lalu pertahankan nilai-nilai di bawah.
+project_id = "myhepeng"
+
+[db]
+major_version = 15            # view security_invoker membutuhkan PostgreSQL 15+
+
+[auth]
+enable_signup = true          # aplikasi single-user: set false setelah akun pemilik dibuat
+# [auth.email] enable_confirmations = true   # disarankan di production
+
+# Edge Function memverifikasi JWT sendiri (middleware requireAuth), dan preflight CORS tidak membawa token,
+# jadi verifikasi di gateway dimatikan. refresh-rates dilindungi header x-cron-secret.
+[functions.api]
+verify_jwt = false
+
+[functions.refresh-rates]
+verify_jwt = false

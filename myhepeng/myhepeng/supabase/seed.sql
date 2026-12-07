@@ -1,0 +1,4 @@
+-- MyHepeng — seed.sql
+-- Hanya untuk development lokal (`supabase db reset`). Semua data di sini WAJIB berlabel DEMO.
+-- Mata uang adalah data referensi dan sudah ada di migration, bukan di sini.
+-- Seed DEMO (wallet + transaksi contoh) ditambahkan setelah Phase 3, saat ada akun pengembangan.

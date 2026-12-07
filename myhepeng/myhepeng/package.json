@@ -1,0 +1,28 @@
+{
+  "name": "myhepeng",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MyHepeng — Personal Finance Management System. Your Money, Your Control.",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:start": "supabase start",
+    "db:reset": "supabase db reset",
+    "db:test": "supabase test db",
+    "sync:edge": "node scripts/sync-edge-shared.mjs",
+    "test:domain": "pnpm --filter @myhepeng/domain test",
+    "functions:serve": "node scripts/sync-edge-shared.mjs && supabase functions serve --no-verify-jwt --env-file supabase/.env",
+    "functions:deploy": "node scripts/sync-edge-shared.mjs && supabase functions deploy api --no-verify-jwt && supabase functions deploy refresh-rates --no-verify-jwt"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.6.0"
+  }
+}

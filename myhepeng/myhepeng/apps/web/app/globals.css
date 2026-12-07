@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light: latar abu muda/putih, permukaan putih, aksen emerald, teks navy */
+:root {
+  --bg: 244 246 248;
+  --surface: 255 255 255;
+  --fg: 11 27 52;
+  --muted: 100 116 139;
+  --line: 226 232 240;
+  --accent: 16 185 129;
+  --accent-fg: 255 255 255;
+  --danger: 239 68 68;
+  --warn: 245 158 11;
+  color-scheme: light;
+}
+/* Dark: latar navy gelap, permukaan charcoal, aksen emerald, teks putih/abu */
+.dark {
+  --bg: 10 18 33;
+  --surface: 28 33 44;
+  --fg: 248 250 252;
+  --muted: 148 163 184;
+  --line: 44 52 68;
+  color-scheme: dark;
+}
+body { @apply bg-bg text-fg antialiased; }
